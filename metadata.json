@@ -1,0 +1,7 @@
+{
+  "name": "CampusBites",
+  "description": "A smart food ordering and management platform for university campuses, featuring pre-ordering, time-slot allocation, and AI-driven demand prediction.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
